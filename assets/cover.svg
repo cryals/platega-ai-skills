@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Platega AI Skills — developer playbooks">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2c"/><stop offset="1" stop-color="#152b37"/></linearGradient>
+    <linearGradient id="line" x2="1"><stop stop-color="#56e0c3"/><stop offset="1" stop-color="#7faaff"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <path d="M790 260h105l44-44h86l56-56h90" fill="none" stroke="url(#line)" stroke-width="3" opacity=".8"/>
+  <path d="M790 220h72l42-42h72l72-72h120" fill="none" stroke="url(#line)" stroke-width="3" opacity=".5"/>
+  <circle cx="940" cy="216" r="7" fill="#56e0c3"/><circle cx="1048" cy="106" r="7" fill="#8bacff"/>
+  <rect x="64" y="60" width="50" height="50" rx="13" fill="#56e0c3"/>
+  <path d="M80 76h18v7H87v6h9v7H80z" fill="#102536"/>
+  <text x="64" y="174" fill="#f2f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">Platega AI Skills</text>
+  <text x="67" y="220" fill="#a8c0ce" font-family="Segoe UI, Arial, sans-serif" font-size="23">Developer playbooks for payment integrations</text>
+  <rect x="65" y="247" width="195" height="4" rx="2" fill="url(#line)"/>
+</svg>
